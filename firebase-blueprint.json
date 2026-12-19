@@ -1,0 +1,129 @@
+{
+  "entities": {
+    "UserAccount": {
+      "title": "UserAccount",
+      "description": "Conta privada do aluno ou administrador, contendo credenciais de acesso aprovacao e preferencias.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "fullName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "email": { "type": "string", "format": "email", "minLength": 3, "maxLength": 160 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "bio": { "type": "string", "maxLength": 280 },
+        "avatarUrl": { "type": "string", "maxLength": 250000 },
+        "cargoAlvo": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "horasPorDia": { "type": "number" },
+        "turnoHorario": { "type": "string", "maxLength": 10 },
+        "role": { "type": "string", "enum": ["student", "admin"] },
+        "status": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "onboardingDone": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "fullName", "email", "displayName", "role", "status", "onboardingDone", "createdAt", "updatedAt"]
+    },
+    "RankingEntry": {
+      "title": "RankingEntry",
+      "description": "Entrada publica do Ranking Tatico dos Aventureiros sem dados sensiveis (sem e-mail).",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "avatarUrl": { "type": "string", "maxLength": 250000 },
+        "bio": { "type": "string", "maxLength": 280 },
+        "cargoAlvo": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "questionsAnswered": { "type": "number" },
+        "questionsCorrect": { "type": "number" },
+        "streakDays": { "type": "number" },
+        "studyDaysCount": { "type": "number" },
+        "totalStudySeconds": { "type": "number" },
+        "tacticalLevel": { "type": "number" },
+        "tacticalClass": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "weeklyBadgeTitle": { "type": "string", "maxLength": 80 },
+        "flagranteConfirmado": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "questionsAnswered", "questionsCorrect", "streakDays", "studyDaysCount", "tacticalLevel", "tacticalClass", "updatedAt"]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Registro de administrador autorizado da plataforma.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "email": { "type": "string", "format": "email", "maxLength": 160 }
+      },
+      "required": ["uid", "email"]
+    },
+    "UserWorkspaceDoc": {
+      "title": "UserWorkspaceDoc",
+      "description": "Estado sincronizado em tempo real da area de estudos do usuario (progresso, cronograma, timer, erros, revisoes, simulados, questoes geradas e historico FOX).",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "docType": { "type": "string", "enum": ["progress", "study_records", "simulados_bank", "fox_chat", "learning_resources"] },
+        "stats": { "type": "object" },
+        "weeklySkillProgress": { "type": "object" },
+        "operacaoState": { "type": "object" },
+        "weeklyCronograma": { "type": "object" },
+        "timerState": { "type": "object" },
+        "activeStage": { "type": "number" },
+        "soundEnabled": { "type": "boolean" },
+        "theme": { "type": "string", "enum": ["light", "dark"] },
+        "errorNotebook": { "type": "array" },
+        "reviews": { "type": "array" },
+        "editalTopics": { "type": "array" },
+        "simuladoHistory": { "type": "array" },
+        "customQuestions": { "type": "array" },
+        "chatHistory": { "type": "array" },
+        "activeCareerId": { "type": "string", "enum": ["pcmg_investigador", "pmmg_soldado", "pmmg_oficial", "cbmmg_soldado", "cbmmg_oficial", "trt4_tecnico", "trt4_analista"] },
+        "referenceSources": { "type": "array" },
+        "didacticGuides": { "type": "array" },
+        "updatedByDeviceId": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "docType", "updatedByDeviceId", "updatedAt"]
+    },
+    "UserMateriaDoc": {
+      "title": "UserMateriaDoc",
+      "description": "Disciplina individual da aba Materias com subtemas, checks Visto/Revisionado e anotacoes editaveis.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "questoesProva": { "type": "number" },
+        "categoria": { "type": "string", "enum": ["Conhecimentos Básicos", "Conhecimentos Específicos", "Personalizada"] },
+        "resumo": { "type": "string", "maxLength": 500 },
+        "orderIndex": { "type": "number" },
+        "isCustom": { "type": "boolean" },
+        "items": { "type": "array" },
+        "updatedByDeviceId": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "id", "name", "questoesProva", "categoria", "orderIndex", "items", "updatedByDeviceId", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserAccount" },
+      "description": "Contas privadas e status de aprovacao de cada usuario."
+    },
+    "/users/{userId}/workspace/{docId}": {
+      "schema": { "$ref": "#/entities/UserWorkspaceDoc" },
+      "description": "Documentos de sincronizacao em tempo real do progresso de estudo de cada usuario."
+    },
+    "/users/{userId}/materias/{subjectId}": {
+      "schema": { "$ref": "#/entities/UserMateriaDoc" },
+      "description": "Disciplinas e subtemas editaveis da aba Materias sincronizados por usuario."
+    },
+    "/ranking/{entryId}": {
+      "schema": { "$ref": "#/entities/RankingEntry" },
+      "description": "Classificacao competitiva publica dos aventureiros aprovados."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Lista de administradores autorizados."
+    }
+  }
+}

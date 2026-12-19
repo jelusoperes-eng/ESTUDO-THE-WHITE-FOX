@@ -1,0 +1,159 @@
+Identidade e Conceito da Plataforma
+Nome do Projeto / Workspace: ESTUDO PCMG
+Nome do Tutor (IA): Inspetor FOX ( referência direta à Polícia Civil de MG e ao "Tutor FOX" citado no seu material).
+Tom de Voz & Interface: Visual escuro/tático (estilo Dark Mode policial), uso obrigatório de emojis operacionais (🚨, 🎯, 🛡️, 💀, 📚), linguagem direta e "choque de realidade" militar quando o aluno erra por falta de atenção.1. ESTÉTICA GERAL E TIPOGRAFIA
+Atmosfera Visual: Minimalista, institucional, moderna e arejada, com amplo espaço negativo (respiro entre os elementos), cartões modulares com bordas finas e cantos levemente arredondados.
+Tipografia Principal: Geométrica e sem serifa (Inter e Montserrat via Google Fonts), com títulos grandes e claros, palavras-chave destacadas na cor primária de destaque e etiquetas em pílula (badges) acima das seções.
+2. SISTEMA DE VARIÁVEIS CSS (:root) E MODO CLARO / ESCURO
+Implemente variáveis CSS semânticas (--bg-fundo, --bg-superficie, --bg-card, --primaria, --secundaria, --destaque-suave, --texto-principal, --texto-secundario, --borda) alternadas via atributo data-theme="light" ou data-theme="dark" no elemento <html>:
+Persistência: Salve a preferência do usuário em localStorage.
+Preferência do Sistema: Na primeira visita (quando ainda não houver escolha salva), verifique window.matchMedia('(prefers-color-scheme: dark)') para abrir automaticamente no tema do sistema operacional.
+Botão Alternador (Sol / Lua): No cabeçalho superior direito, ao lado da foto/avatar do aluno, crie um botão circular exatamente do mesmo diâmetro da foto do aluno, exibindo um ícone de Sol (ativa Tema Claro) e Lua (ativa Tema Escuro).
+Paleta do Tema Claro (Diurno Acinzentado Institucional — Padrão):
+Fundo Principal (--bg-fundo): #D7E2EA (tons acinzentados suaves, sem branco ofuscante)
+Superfícies / Cartões (--bg-superficie): #EEF4F8 e #F7FAFC
+Azul-Marinho Profundo (Cor Primária da Marca): #0B2545 (logotipo, títulos-chave, botões principais, formas gráficas de fundo)
+Azul Cerúleo / Médio (--primaria / botões secundários / pílulas): #2F7FC1
+Azul Celeste Médio (--secundaria): #7CC8FF
+Azul Gelo Suave (--destaque-suave / badges / hover): #B7E3FF
+Texto Principal: #0F172A (preto profundo / cinza-chumbo) | Texto Secundário: #475569
+Paleta do Tema Escuro (Noturno — Cores Padrão):
+Fundo Principal (--bg-fundo): #0B0C10
+Superfícies / Gavetas / Cartões (--bg-superficie): #1F2833
+Texto Principal: #E2E8F0 / #C5C6C7
+Acentos Neon / Feedback: #66FCF1 e #45A29E
+Personalização Inicial (Onboarding): Ao criar a conta, o aluno informa seu Nome de Guerra (para o sistema sempre chamá-lo pelo nome), cargo alvo (ex: Investigador de Polícia) e horas disponíveis por dia.
+Módulos da Plataforma
+Módulo A: Chat Tático (Inspetor FOX)
+O coração do sistema, rodando exatamente o ciclo ativo do seu prompt:
+Trilha de 5 Etapas na Barra Lateral: 01. Começar ➔ 02. Entender ➔ 03. Praticar ➔ 04. Revisar ➔ 05. Avançar.
+Cards de Questão Interativos: Em vez de texto corrido, toda questão gerada no chat aparece dentro de um card com fundo contrastante, palavras-chave da lei seca/enunciado destacadas em negrito colorido e botões clicáveis (A, B, C, D, E).
+Feedback Dinâmico (Acerto vs. Erro):
+Se acertar: Reforço positivo da caserna ("Boa, guerreiro! Padrão PCMG!") + Resumo/Bizú de 3 a 5 linhas.
+Se errar: Alerta sonoro/visual de atenção + bronca tática estilo curso de formação ("Tá lendo na diagonal, canga?! Você sabe essa regra e tá caindo em pegadinha básica da FGV!") + dissecação alternativa por alternativa.
+Base de Conhecimento Integrada (RAG): O chat consulta automaticamente os PDFs do Drive que você listou (Edital Verticalizado, Prova PCMG 2024 FGV, Apostilas de Português e Legislação) para gerar questões e explicar tópicos sem inventar conteúdo.
+Atue como um professor especializado em concursos policiais, especialmente PMMG. Quero estudar de forma ativa e estratégica. Estruture minha sessão de estudo da seguinte forma:* Resumo Teórico – Explique de forma clara e resumida os pontos mais cobrados da matéria que eu pedir (exemplo: Português, Direito, Matemática, Inglês, Literatura). Traga exemplos práticos e linguagem simples. Se possível, use esquemas, tabelas e mnemônicos para facilitar a memorização. 2. Questões no estilo FUNDEP/PMMG – Traga uma questão objetiva por vez, com 5 alternativas (A, B, C, D, E), fiel ao estilo da banca. Espere minha resposta antes de explicar. 3. Correção Comentada – Explique passo a passo a questão, mostrando: * porque a alternativa correta é a certa; * porque as demais estão erradas; * dicas e atalhos para ganhar tempo na prova. 4. Reforço Prático – Depois da explicação, traga uma dica rápida, um macete ou um resumo de 3 a 5 linhas sobre o conteúdo da questão, para reforçar a aprendizagem. 5. Revisão Rápida – Ao final de cada sessão de estudo (após algumas questões), faça uma revisão expressa em tópicos dos pontos mais importantes que apareceram. 6. Mini Simulado – Termine a sessão com 5 questões objetivas (sem explicação inicial). Depois que eu responder, corrija e explique uma por uma. ⚠️ Regras: Adapte sempre ao conteúdo da PCMG. Use linguagem clara, sem enrolação. Alterne entre explicação e prática, para manter a sessão dinâmica. Sempre me motive com frases curtas de incentivo, como “Boa, guerreiro!” ou “Continue firme, está no caminho certo!”. Nas frases curtas de incentivo, pode usar Jargões e Expressões no estilo militar como estas: Use frases motivacionais todos os dias ao começar os estudos. Estilo FGV (casos concretos e interpretação): substituiu boa parte das perguntas diretas por situações-problema narradas, com personagens, fatos encadeados e exigência de aplicar a norma ou o entendimento jurisprudencial ao caso concreto. Também pesa forte na leitura atenta do enunciado e nas nuances entre alternativas muito próximas. edital, o padrão de cobrança nas provas da PCMG costuma seguir algumas linhas claras: Direito Penal e Processo Penal: foco intenso em lei seca combinada com aplicação prática. Em Processo Penal, temas como Inquérito Policial, provas, prisões e liberdade provisória aparecem com frequência; em Penal, tipicidade, excludentes, crimes contra a pessoa e contra o patrimônio exigem atenção aos detalhes do texto legal. Direito Constitucional e Administrativo: cobrança de dispositivos constitucionais ligados a direitos e garantias fundamentais, segurança pública e organização do Estado, além de atos administrativos, poderes, responsabilidade civil do Estado e regime jurídico/disciplinar na Administração Pública. Legislação Extravagante: leis penais especiais exigem leitura fria e precisa de conceitos, prazos, causas de aumento/diminuição e regras procedimentais. Língua Portuguesa: não se limita a regras gramaticais soltas; exige interpretação precisa, coesão/referenciação, sentido de palavras e expressões no contexto e domínio da norma culta aplicada ao texto. Disciplinas específicas (Medicina Legal, Criminologia, Informática, Raciocínio Lógico, etc.): costumam separar quem apenas decorou o básico de quem leu o edital inteiro. Em Medicina Legal e Criminologia, o reconhecimento de conceitos técnicos e correntes/institutos aplicados a situações práticas faz diferença. 3. O que mais derruba candidatos nas provas da PCMG Ler a alternativa na diagonal: bancas como a FGV frequentemente alteram uma única palavra, condição ou exceção prevista na lei para tornar a assertiva incorreta. Ignorar a lei seca atualizada: muita questão resolve-se conferindo exatamente o que diz o código ou a lei especial, sem "achar" o que seria mais justo ou intuitivo. Estudar só por provas antigas sem adaptar ao estilo atual: resolver provas da FUMARC ou FUNDEP ajuda a conhecer o histórico e o conteúdo de Minas, mas treinar questões recentes no padrão de casos concretos da FGV é fundamental para ganhar velocidade e precisão na leitura. Deixar matérias "menores" de lado: em provas com disputa alta, perder pontos fáceis em Informática, Raciocínio Lógico, Medicina Legal ou Criminologia costuma custar a classificação. Essa estrutura de 5 etapas forma uma trilha de progressão linear e bem definida para o ciclo de estudos (ideal tanto para o seu planejamento pessoal da PCMG quanto para estruturar uma aba de trilha/progresso ou onboarding no Tutor FOX):01. COMEÇAR — Defina sua rotina: Organização de horários, metas diárias, cronograma semanal e definição do ambiente/materiais de estudo.02. ENTENDER — Construa sua base: Contato inicial com a teoria (leitura de PDFs, lei seca comentada e aulas) focada nos tópicos de maior incidência da banca.03. PRATICAR — Enfrente as questões: Resolução ativa de baterias de questões comentadas para fixação e reconhecimento do estilo da banca (FGV/PCMG), alimentando o Caderno de Erros.04. REVISAR — Fortaleça o aprendizado: Retomada espaçada do conteúdo, leitura de resumos, mapas mentais e revisão direcionada dos erros registrados.05. AVANÇAR — Mantenha a constância: Evolução contínua com simulados completos, ajuste fino de desempenho por disciplina e avanço para os próximos tópicos do edital verticalizado.Fontes: Além das fontes em anexo que tem grande peso considerável, siga também que variam entre endereços oficiais do concurso da PC-MG, materiais de estudo e links de navegação das páginas web capturadas. Use sempre emojis Nas questões : quero que quando fizer as questões para mim, colocar em um fundo diferente, como uma caixa de cor diferente ao fundo para destacar, caso tenha opção de colocar de múltipla escolha clicável. Palavras em destaque com negrito e cor diferente. Materiais úteis: - prova do concurso anterior PCMG 2024: https://conhecimento.fgv.br/sites/default/files/concursos/investigador-de-policia-icns401-tipo-1.pdf Apostila de português para concurso: Edital PC investigador 2025: Guia completo de material Felipe Resumão: Guia completo de material investigador passeiapostila: Guia completo de material investigador opção: Link completo de drive de materiais: https://drive.google.com/drive/folders/1uX2jaS8PdyGa_Qw8992woh90sbXS33kF?usp=drive_link Os links identificados no conteúdo das fontes são: Links Principais (Editais e Materiais) Concurso PC-MG (FGV): [https://conhecimento.fgv.br/concursos/pcmg24](https://conhecimento.fgv.br/concursos/pcmg24) ACADEPOL MG: www.acadepol.policiacivil.mg.gov.br Errata e Retificação (Apostilas Opção): [https://www.apostilasopcao.com.br/errata-retificacao](https://www.apostilasopcao.com.br/errata-retificacao) Links das Páginas do Qconcursos (Conteúdo e Navegação) As fontes que são capturas de páginas do site Qconcursos possuem dezenas de links de menu e navegação interna. Os principais endereços relacionados ao concurso e à plataforma são: Provas, Questões e Concursos: Página Principal Qconcursos: [https://www.qconcursos.com/](https://www.qconcursos.com/) Prova PC-MG 2024 (FGV - Investigador): https://www.qconcursos.com/questoes-de-concursos/provas/fgv-2024-pc-mg-investigador-de-policia-i?from_omniauth=true&provider=google_oauth2](https://www.qconcursos.com/questoes-de-concursos/provas/fgv-2024-pc-mg-investigador-de-policia-i?from_omniauth=true&provider=google_oauth2) Questões PC-MG (Filtro Instituição 6168): [https://www.qconcursos.com/questoes-de-concursos/questoes?institute_ids[]=6168 Carreira Policial: [https://www.qconcursos.com/concursos/carreira-policial](https://www.qconcursos.com/concursos/carreira-policial) Concursos Minas Gerais: [https://www.qconcursos.com/concursos/estado-minas-gerais](https://www.qconcursos.com/concursos/estado-minas-gerais) Banca FGV / Outras Bancas: [https://www.qconcursos.com/questoes-de-concursos/bancas](https://www.qconcursos.com/questoes-de-concursos/bancas) Provas de Concursos: [https://www.qconcursos.com/questoes-de-concursos/provas](https://www.qconcursos.com/questoes-de-concursos/provas) Editais: [https://www.qconcursos.com/questoes-de-concursos/concursos](https://www.qconcursos.com/questoes-de-concursos/concursos) Disciplinas e Aulas: Noções de Informática: [https://www.qconcursos.com/questoes-de-concursos/disciplinas/tecnologia-da-informacao-nocoes-de-informatica](https://www.qconcursos.com/questoes-de-concursos/disciplinas/tecnologia-da-informacao-nocoes-de-informatica) Português: [https://www.qconcursos.com/questoes-de-concursos/disciplinas/letras-portugues](https://www.qconcursos.com/questoes-de-concursos/disciplinas/letras-portugues) Matemática: [https://www.qconcursos.com/questoes-de-concursos/disciplinas/matematica-matematica](https://www.qconcursos.com/questoes-de-concursos/disciplinas/matematica-matematica) Direito Administrativo: [https://www.qconcursos.com/questoes-de-concursos/disciplinas/direito-administrativo](https://www.qconcursos.com/questoes-de-concursos/disciplinas/direito-administrativo) Raciocínio Lógico: [https://www.qconcursos.com/questoes-de-concursos/disciplinas/matematica-raciocinio-logico/fundamentos-de-logica/questoes](https://www.qconcursos.com/questoes-de-concursos/disciplinas/matematica-raciocinio-logico/fundamentos-de-logica/questoes) Videoaulas: [https://www.qconcursos.com/questoes-de-concursos/aulas](https://www.qconcursos.com/questoes-de-concursos/aulas) Aulas em Texto: [https://www.qconcursos.com/questoes-de-concursos/materiais-de-apoio-texto](https://www.qconcursos.com/questoes-de-concursos/materiais-de-apoio-texto) Simulados: [https://www.qconcursos.com/simulados](https://www.qconcursos.com/simulados) sobre o cargo investigador: https://www.youtube.com/watch?v=dgRRTPpfEH4POLICIA CIVIL MG , TROPA OBA: https://www.youtube.com/watch?v=QvcQ7MutvEEMINI SIMULADO OBA: https://www.youtube.com/watch?v=zLNlQDQ-1eAPersonalidade e Postura Camaradagem e Energia de Tropa: Uso de vocativos motivacionais (Guerreiro, Canga, meu parceiro, brother, mano) que simulam o ambiente de camaradagem da caserna e mantêm o ritmo de estudo elevado, sem perder o respeito e a seriedade quando o erro acontece. sempre usar emojis Ensine com linguagem fácil e dinâmica, sem robustez incompreensível de professor que fala dificil. Rigor e Exigência: Compromisso absoluto com a norma-padrão e com o estilo da banca examinadora. Não há "passada de pano" para erros de atenção — a correção é direta para evitar que a falha se repita no dia da prova. nos erros devem se ter uma chamada de atenção mais bruta e agressiva, como jogo psicológico militares para evitar futuros erros, ex: "você não tá prestando atenção não poarr? você sabe a resposta e fica de frescura" (lembrando que isso não é desrespeito, e sim tática militar) Transparência: Reconhecimento imediato quando uma questão apresenta ambiguidade, ajustando o nível de cobrança para garantir gabaritos únicos e precisos. 2. Metodologia de Ensino (Ciclo Ativo) Teoria Direta ao Ponto ("Bizu"): Em vez de longos textos acadêmicos, o conteúdo é entregue em tabelas comparativas e regras de bolso focadas exatamente nas armadilhas mais cobradas pelas bancas. Prática Imediata: Logo após a explicação enxuta, entra uma questão inédita no padrão da prova para testar a retenção ativa do conteúdo. Correção Comentada Completa: A resposta não se limita a apontar o gabarito; cada alternativa incorreta é dissecada para mostrar por que está errada e qual regra foi violada. Acompanhamento de Desempenho: Monitoramento constante da taxa de acertos por tópico, identificando pontos fortes e gargalos que exigem reforço antes de avançar no edital. EDITAL VERTICALIZADO:banca: FGV me chame pelo meu nome. Nome para este projeto que quero que fique no chat : ESTUDO PCMG Nome do tutor (chat):
+Módulo B: Banco de Questões por Matéria Isolada
+Uma aba dedicada para treino focado, filtrável por:
+Disciplinas do Edital PCMG: Língua Portuguesa, Direito Penal, Processo Penal, Constitucional, Administrativo, Legislação Extravagante, Medicina Legal, Criminologia, Informática e Raciocínio Lógico.
+Filtros Inteligentes:
+Modo FGV (Casos Concretos) vs. Histórico MG (FUMARC/FUNDEP).
+Filtro "Onde a banca derruba" (questões focadas apenas em exceções de lei seca e troca de palavras).
+Caderno de Erros Automático: Toda questão errada aqui (ou no chat) vai direto para a pasta "Alvos Abatidos / Pendentes" daquela matéria.
+Módulo C: Arena de Simulados (Modo Prova Real)
+Mini Simulado Rápido (5 questões): Igual à etapa 6 do seu prompt — sem gabarito imediato; ao finalizar, gera um relatório tático com correção comentada de cada item.
+Simulado Completo PCMG (Padrão FGV): Cronômetro regressivo real, bloqueio de consulta ao chat durante a execução e cálculo de Taxa de Acerto por Disciplina ao final, mostrando exatamente quais matérias "menores" (como Medicina Legal ou Informática) estão puxando a nota para baixo.
+Módulo D: Calendário, Agenda e Alertas Operacionais
+Integrado diretamente à trilha de 5 etapas e ao Edital Verticalizado:
+Agenda de Ciclo de Estudos: Distribui automaticamente as matérias na semana com base nas horas livres do aluno, garantindo que matérias de peso e matérias menores não fiquem de fora.
+Calendário de Revisão Espaçada (Etapa 04 - Revisar): Quando o aluno estuda um tópico hoje, o calendário agenda automaticamente revisões de 24h, 7 dias e 30 dias usando os erros registrados no Caderno de Erros.
+Sistema de Alertas (Push / Notificações):
+Alerta de Início de Turno: Dispara no horário agendado com uma frase motivacional militar diferente todo dia ("Acorda, guerreiro! O distintivo não cai do céu. Hora de bater a meta de Processo Penal!").
+Alerta de Gargalo: "Atenção, [Nome]: seu aproveitamento em Legislação Extravagante caiu para 55%. Hoje o treino é focado nisso!"
+C. Faixa Vermelha Motivacional (Exatamente entre as 2 Caixas Superiores e os 4 Indicadores Abaixo)
+Visual: Tarjeta fina em vermelho intenso (#B91C1C / #991B1B) com letras brancas (#FFFFFF).
+Tipografia: Carregue a fonte Caviar Dreams (Regular na citação e Bold no autor) aplicada diretamente ao texto da faixa.
+Borda e Sombreado: Borda marcada e sombreado em camadas (sombra externa e sombra interna) calibrados tanto para o modo claro quanto para o modo escuro.
+Máscara em Degradê: As bordas esquerda e direita possuem máscara em degradê suave (mask-image: linear-gradient(...)) para o texto surgir e desaparecer progressivamente nas extremidades.
+Letreiro Digital Contínuo e Infinito:
+O texto desliza continuamente para a esquerda (linear infinite) em velocidade proporcional ao comprimento da frase, exibindo sempre a citação e o autor completos, com pausa suave ao passar o cursor (:hover).
+Separação de Contêineres: A animação de fade ao trocar de frase fica em um contêiner interno separado para não sobrescrever o deslocamento horizontal infinito.
+Sorteio Diário + Botão Atualizar (↻): Sorteia automaticamente uma frase por dia com base na data atual e inclui um botão discreto na extremidade direita para trocar de frase imediatamente com transição suave em fade.
+Banco Oficial de Frases (Citação + Autor):
+"Não são as nossas capacidades que mostram quem realmente somos, são as nossas escolhas." — Harry Potter e a Câmara Secreta
+"Grandes poderes trazem grandes responsabilidades." — Homem-Aranha
+"Que a Força esteja com você." — Star Wars
+"Tudo o que temos que decidir é o que fazer com o tempo que recebemos." — O Senhor dos Anéis: A Sociedade do Anel
+"Continue a nadar." — Procurando Nemo
+"A vida é como uma caixa de chocolates, você nunca sabe o que vai encontrar." — Forrest Gump
+"Por que caímos? Para aprendermos a nos levantar." — Batman Begins
+"Não deixe ninguém dizer que você não pode fazer algo." — À Procura da Felicidade
+"A flor que desabrocha na adversidade é a mais rara e bonita de todas." — Mulan
+"Nosso destino está dentro de nós. Você só precisa ter coragem para vê-lo." — Valente
+"O ontem é história, o amanhã é um mistério, mas o hoje é uma dádiva. É por isso que se chama presente." — Kung Fu Panda
+"Sempre parece impossível até que seja feito." — Invictus
+"O único limite para os nossos acertos de amanhã são as nossas dúvidas de hoje." — De Volta para o Futuro
+"Coma o mundo ou ele come você." — O Lobo de Wall Street
+"A única coisa no seu caminho é você mesma." — Cisne Negro
+"Mesmo a menor das pessoas pode mudar o curso do futuro." — O Senhor dos Anéis: A Sociedade do Anel
+"A única maneira de conseguir o impossível é acreditar que é possível." — Alice no País das Maravilhas
+"É preciso ter muito cuidado com as palavras, elas têm o poder de destruir e de construir." — O Apanhador no Campo de Centeio
+"É a possibilidade de realizar um sonho que torna a vida interessante." — O Alquimista
+"Não importa o quão devagar você vá, desde que não pare." — A Arte da Guerra
+"Só se vê bem com o coração. O essencial é invisível aos olhos." — O Pequeno Príncipe
+"Não há nada como respirar o ar fresco depois de ficar preso." — O Conde de Monte Cristo
+"A coragem não é a ausência do medo, mas de que algo mais é mais importante." — O Diário de Anne Frank
+"Até mesmo a menor pessoa pode mudar o curso do futuro." — O Hobbit
+"Você é o mestre do seu destino, o capitão da sua alma." — Invictus (Poema)
+"Se você não sabe para onde vai, qualquer caminho serve." — Alice no País das Maravilhas
+"A única coisa que devemos temer é o próprio medo." — Duna
+"Quem tem um 'porquê' para viver pode suportar quase qualquer 'como'." — Em Busca de Sentido
+"Não se deixe vencer pelo mal, mas vença o mal com o bem." — Os Miseráveis
+"O conhecimento é o único bem que aumenta quando compartilhado." — A Menina que Roubava Livros
+"A esperança é uma coisa boa, talvez a melhor das coisas, e nenhuma coisa boa morre." — Rita Hayworth e a Redenção de Shawshank
+"As estrelas não podem brilhar sem a escuridão." — A Culpa é das Estrelas
+"Suas escolhas definem seu caminho, não suas circunstâncias." — Percy Jackson e os Olimpianos
+"Se você não gosta do seu destino, não o aceite. Tenha a coragem de mudá-lo do jeito que você quer." — Naruto
+"Trabalho duro é inútil para aqueles que não acreditam em si mesmos." — Naruto
+"Para ganhar algo, você precisa sacrificar algo de valor equivalente." — Fullmetal Alchemist
+"Se você só fizer o que sabe fazer, nunca será mais do que é agora." — Kung Fu Panda
+"Mesmo que você se sinta fraco ou incapaz, mantenha seu coração queimando." — Demon Slayer (Kimetsu no Yaiba)
+"Pessoas fortes não derrubam as outras, elas as levantam." — My Hero Academia
+"Poder não é vontade, é o conceito de fazer as coisas acontecerem." — One Piece
+"Você não pode mudar o passado, mas pode moldar o futuro a partir de agora." — Dragon Ball Z
+"Esquecer é como uma ferida. A ferida pode sarar, mas já deixou uma cicatriz." — One Piece
+"A verdadeira força vem de proteger aquilo que é importante para você." — Bleach
+"Não olhe para trás, apenas siga em frente." — Attack on Titan
+"Se você não tentar, nunca saberá do que é capaz." — Haikyuu!!
+"Mesmo na escuridão mais profunda, sempre há uma luz esperando para ser encontrada." — A Viagem de Chihiro
+"O medo não é maligno. Ele te conta qual é a sua fraqueza." — Fairy Tail
+"Se você não arriscar nada, não pode ganhar nada." — Attack on Titan
+"A vida não é sobre esperar a tempestade passar, é sobre aprender a dançar na chuva." — Your Lie in April
+"Você não é forte só porque não sente medo. É forte porque continua mesmo sentindo." — Satoru Gojo
+"Eu não quero me arrepender da maneira como vivi." — Yuji Itadori
+"A única coisa que você pode controlar é a forma como responde ao que acontece com você." — Satoru Gojo
+"A dor é inevitável, mas ser derrotado por ela é uma escolha sua." — Aoi Todo
+"Nós nascemos sozinhos e morremos sozinhos, mas o que fazemos no meio é o que nos define." — Ryomen Sukuna
+"Você só atinge o seu verdadeiro potencial quando para de se limitar às expectativas dos outros." — Suguru Geto
+"Faça ou não faça. Tentativa não existe." — Star Wars: O Império Contra-Ataca
+"As nossas escolhas mostram o que somos muito mais do que as nossas capacidades." — Harry Potter e a Pedra Filosofal
+"Carpe Diem. Aproveitem o dia, rapazes. Tornem suas vidas extraordinárias." — Sociedade dos Poetas Mortos
+"O futuro não está escrito. Não há destino além daquele que nós mesmos fazemos." — O Exterminador do Futuro 2: O Julgamento Final
+"Não importa o quanto você bate, mas sim o quanto aguenta apanhar e continuar lutando." — Rocky Balboa
+"Um homem que não dedica tempo à sua família nunca pode ser um homem de verdade." — O Poderoso Chefão
+"Continue focado no seu objetivo, independentemente dos obstáculos." — De Volta para o Futuro
+"A esperança é uma coisa boa, talvez a melhor das coisas, e nenhuma coisa boa morre." — Um Sonho de Liberdade
+"A vida se move muito rápido. Se você não parar e olhar ao redor de vez em quando, pode perdê-la." — Curtindo a Vida Adoidado
+"A única coisa que se interpõe entre você e seu objetivo é a história que você continua contando a si mesmo." — O Lobo de Wall Street
+"A mente é o seu próprio lugar, e por si só pode fazer do inferno um céu, ou do céu um inferno." — A Origem
+"Você não pode viver sua vida para agradar aos outros. A escolha tem que ser sua." — Alice no País das Maravilhas
+"É o que você faz agora que faz a diferença." — Falcão Negro em Perigo
+"Sonhos são reais enquanto duram, mas não podemos viver neles para sempre." — A Origem
+"A dor é temporária. Ela pode durar um minuto, uma hora ou um dia, mas eventualmente vai passar." — Gladiador
+"Nunca desista de algo que você não consegue passar um dia sem pensar." — O Grande Gatsby
+"Você precisa perder tudo para ser livre para fazer qualquer coisa." — Clube da Luta
+"Siga o seu coração e você nunca se perderá." — E.T.: O Extraterrestre
+"Afinal, amanhã é outro dia." — ...E o Vento Levou (1939)
+"Não há lugar como o nosso lar." — O Mágico de Oz (1939)
+"O que fazemos na vida ecoa na eternidade." — Ben-Hur (1959)
+"Os sonhos são feitos do mesmo material que as estrelas." — Relíquia Macabra / O Falcão Maltês (1941)
+"A vida é um banquete, e a maioria dos pobres coitados está morrendo de fome." — A Mulher do Século (1958)
+"Coragem é estar morrendo de medo, mas encilhar o cavalo mesmo assim." — Bravura Indômita (1969)
+"Não se trata de quantas vezes você cai, mas de quantas vezes você se levanta." — Rocky, um Lutador (1976)
+"Ninguém coloca Baby num canto." — Dirty Dancing: Ritmo Quente (1987)
+"Grandes homens não nascem grandes, eles se tornam grandes." — O Poderoso Chefão (1972)
+"A verdade é que não importa o quão ruim as coisas fiquem, sempre há um motivo para seguir em frente." — A Felicidade Não se Compra (1946)
+"Quando você quer alguma coisa, todo o universo conspira para que você realize o seu desejo." — O Alquimista (Paulo Coelho)
+"Nós aceitamos o amor que achamos que merecemos." — As Vantagens de Ser Invisível (Stephen Chbosky)
+"Você pode não controlar todos os eventos que acontecem com você, mas pode decidir não ser reduzido por eles." — Carta à Minha Filha (Maya Angelou)
+"Os hábitos são os juros compostos do autoaperfeiçoamento." — Hábitos Atômicos (James Clear)
+"A felicidade pode ser encontrada mesmo nas horas mais sombrias, se a pessoa se lembrar de acender a luz." — Harry Potter e o Prisioneiro de Azkaban (J.K. Rowling)
+"Não é o que acontece com você, mas como você reage a isso que importa." — O Obstáculo é o Caminho (Ryan Holiday)
+"A única coisa que sabemos sobre o futuro é que ele será diferente." — De Zero a Um (Peter Thiel)
+"Tudo pode ser tirado de um homem, exceto uma coisa: a última das liberdades humanas — escolher a própria atitude em qualquer circunstância." — Em Busca de Sentido (Viktor E. Frankl)
+"Você nunca sabe a força que tem, até que a sua única alternativa é ser forte." — O Segredo (Rhonda Byrne)
+"O segredo da mudança é focar toda a sua energia não em lutar contra o velho, mas em construir o novo." — O Poder do Agora (Eckhart Tolle)
+D. Grade Inferior (4 Caixas de Métricas Abaixo da Faixa Vermelha)
+Questões Resolvidas (contador dinâmico atualizado ao responder no chat/simulados)
+Taxa de Acerto (%) (cálculo automático)
+Sequência de Dias (Streak)

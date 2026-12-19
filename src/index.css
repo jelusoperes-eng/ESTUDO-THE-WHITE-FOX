@@ -1,0 +1,250 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
+:root,
+[data-theme="light"] {
+  --bg-fundo: #D7E2EA;
+  --bg-superficie: #EEF4F8;
+  --bg-card: #F7FAFC;
+  --marca: #0B2545;
+  --primaria: #2F7FC1;
+  --secundaria: #7CC8FF;
+  --destaque-suave: #B7E3FF;
+  --texto-principal: #0F172A;
+  --texto-secundario: #475569;
+  --borda: rgba(11, 37, 69, 0.14);
+  --sombra-card: 0 2px 10px rgba(11, 37, 69, 0.06);
+  --faixa-sombra: 0 6px 18px rgba(11, 37, 69, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.22), inset 0 -2px 6px rgba(0, 0, 0, 0.25);
+  --faixa-borda: rgba(127, 29, 29, 0.75);
+  --sucesso: #15803D;
+  --sucesso-bg: rgba(21, 128, 61, 0.1);
+  --erro: #B91C1C;
+  --erro-bg: rgba(185, 28, 28, 0.1);
+  --alerta: #B45309;
+  --alerta-bg: rgba(180, 83, 9, 0.1);
+  --questao-chat-bg: #FEF8E8;
+  --questao-chat-alt-bg: #FFFFFF;
+  --questao-chat-borda: rgba(180, 83, 9, 0.34);
+  --questao-chat-header: #0B2545;
+  --cron-day-bg: #DBEAFE;
+  --cron-day-border: #93C5FD;
+  --cron-day-text: #1E3A8A;
+  --cron-today-bg: #FEF3C7;
+  --cron-today-border: #F59E0B;
+  --cron-today-text: #92400E;
+  --cron-b1-bg: #EFF6FF;
+  --cron-b1-text: #0F172A;
+  --cron-m1-bg: #ECFEFF;
+  --cron-m1-text: #155E75;
+  --cron-c1-bg: #E0E7FF;
+  --cron-c1-text: #3730A3;
+  --cron-b2-bg: #F5F3FF;
+  --cron-b2-text: #2E1065;
+  --cron-m2-bg: #FFF7ED;
+  --cron-m2-text: #9A3412;
+  --cron-c2-bg: #FEF9C3;
+  --cron-c2-text: #854D0E;
+  --cron-done-bg: #DCFCE7;
+  --cron-done-text: #166534;
+  --cron-done-border: #22C55E;
+}
+
+[data-theme="dark"] {
+  --bg-fundo: #0B0C10;
+  --bg-superficie: #1F2833;
+  --bg-card: #141B23;
+  --marca: #66FCF1;
+  --primaria: #66FCF1;
+  --secundaria: #45A29E;
+  --destaque-suave: rgba(102, 252, 241, 0.13);
+  --texto-principal: #E2E8F0;
+  --texto-secundario: #C5C6C7;
+  --borda: rgba(102, 252, 241, 0.18);
+  --sombra-card: 0 4px 16px rgba(0, 0, 0, 0.45);
+  --faixa-sombra: 0 8px 24px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.18), inset 0 -2px 8px rgba(0, 0, 0, 0.45);
+  --faixa-borda: rgba(248, 113, 113, 0.35);
+  --sucesso: #34D399;
+  --sucesso-bg: rgba(52, 211, 153, 0.12);
+  --erro: #F87171;
+  --erro-bg: rgba(248, 113, 113, 0.12);
+  --alerta: #FBBF24;
+  --alerta-bg: rgba(251, 191, 36, 0.12);
+  --questao-chat-bg: #132236;
+  --questao-chat-alt-bg: #1B2D45;
+  --questao-chat-borda: rgba(251, 191, 36, 0.38);
+  --questao-chat-header: #0B1626;
+  --cron-day-bg: #172554;
+  --cron-day-border: #2563EB;
+  --cron-day-text: #BFDBFE;
+  --cron-today-bg: #451A03;
+  --cron-today-border: #D97706;
+  --cron-today-text: #FDE68A;
+  --cron-b1-bg: #0F233A;
+  --cron-b1-text: #F1F5F9;
+  --cron-m1-bg: #0B2E36;
+  --cron-m1-text: #A5F3FC;
+  --cron-c1-bg: #1E1B4B;
+  --cron-c1-text: #C7D2FE;
+  --cron-b2-bg: #22193D;
+  --cron-b2-text: #EDE9FE;
+  --cron-m2-bg: #2D1B10;
+  --cron-m2-text: #FED7AA;
+  --cron-c2-bg: #332908;
+  --cron-c2-text: #FDE047;
+  --cron-done-bg: #064E3B;
+  --cron-done-text: #6EE7B7;
+  --cron-done-border: #10B981;
+}
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-fundo);
+    color: var(--texto-principal);
+    transition: background-color 200ms cubic-bezier(0.16, 1, 0.3, 1), color 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-fundo);
+    color: var(--texto-principal);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Montserrat", "Plus Jakarta Sans", sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  input[type="password"]::-ms-reveal,
+  input[type="password"]::-ms-clear {
+    display: none;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Faixa Vermelha Motivacional — Caviar Dreams + Marquee Infinito */
+.font-caviar {
+  font-family: "Caviar Dreams", "Plus Jakarta Sans", sans-serif;
+}
+
+.motivational-strip {
+  background: linear-gradient(90deg, #991B1B 0%, #B91C1C 50%, #991B1B 100%);
+  color: #FFFFFF;
+  border: 1px solid var(--faixa-borda);
+  box-shadow: var(--faixa-sombra);
+}
+
+.motivational-mask {
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 5%, #000 92%, transparent 100%);
+}
+
+@keyframes pcmgMarquee {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation-name: pcmgMarquee;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.motivational-strip:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.quote-fade-inner {
+  transition: opacity 280ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes pomodoroBlinkCard {
+  0%, 100% {
+    border-color: #EF4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.45), 0 24px 60px rgba(239, 68, 68, 0.32);
+  }
+  50% {
+    border-color: #FBBF24;
+    box-shadow: 0 0 0 7px rgba(251, 191, 36, 0.55), 0 24px 60px rgba(251, 191, 36, 0.35);
+  }
+}
+
+@keyframes pomodoroBlinkBadge {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+    background-color: #DC2626;
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.04);
+    background-color: #D97706;
+  }
+}
+
+.pomodoro-blink-card {
+  animation: pomodoroBlinkCard 0.85s ease-in-out infinite;
+}
+
+.pomodoro-blink-badge {
+  animation: pomodoroBlinkBadge 0.85s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+  .pomodoro-blink-card,
+  .pomodoro-blink-badge {
+    animation: none;
+  }
+}
+
+/* Caderno de Erros & Revisão — Papel pautado e margem de caderno */
+.notebook-sheet {
+  --notebook-bg: #FCF9F1;
+  --notebook-line: rgba(47, 127, 193, 0.12);
+  --notebook-margin: rgba(185, 28, 28, 0.22);
+  --notebook-ring: #94A3B8;
+  --notebook-spine: #EDE6D6;
+  background-color: var(--notebook-bg);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 31px,
+    var(--notebook-line) 31px,
+    var(--notebook-line) 32px
+  );
+  box-shadow: 0 10px 30px rgba(11, 37, 69, 0.1);
+}
+
+[data-theme="dark"] .notebook-sheet {
+  --notebook-bg: #111923;
+  --notebook-line: rgba(102, 252, 241, 0.08);
+  --notebook-margin: rgba(248, 113, 113, 0.25);
+  --notebook-ring: #475569;
+  --notebook-spine: #0C131C;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.48);
+}
+
+.notebook-margin-line {
+  border-color: var(--notebook-margin);
+}

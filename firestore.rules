@@ -1,0 +1,513 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isBootstrappedAdmin() {
+      return isVerifiedUser() && request.auth.token.email == 'jelusoperes@gmail.com';
+    }
+
+    function isAdmin() {
+      return isBootstrappedAdmin() || (
+        isVerifiedUser() &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isApprovedUserDoc(uid) {
+      return isBootstrappedAdmin()
+        || isAdmin()
+        || get(/databases/$(database)/documents/users/$(uid)).data.status == 'approved';
+    }
+
+    function isValidUserAccount(data) {
+      return data.keys().hasAll([
+          'uid',
+          'fullName',
+          'email',
+          'displayName',
+          'role',
+          'status',
+          'onboardingDone',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'fullName',
+          'email',
+          'displayName',
+          'bio',
+          'avatarUrl',
+          'cargoAlvo',
+          'horasPorDia',
+          'turnoHorario',
+          'role',
+          'status',
+          'onboardingDone',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.uid is string && data.uid.size() >= 1 && data.uid.size() <= 128
+        && data.fullName is string && data.fullName.size() >= 1 && data.fullName.size() <= 120
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 160
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80
+        && (!('bio' in data) || (data.bio is string && data.bio.size() <= 280))
+        && (!('avatarUrl' in data) || (data.avatarUrl is string && data.avatarUrl.size() <= 250000))
+        && (!('cargoAlvo' in data) || (data.cargoAlvo is string && data.cargoAlvo.size() <= 80))
+        && (!('horasPorDia' in data) || (data.horasPorDia is number && data.horasPorDia >= 1 && data.horasPorDia <= 24))
+        && (!('turnoHorario' in data) || (data.turnoHorario is string && data.turnoHorario.size() <= 10))
+        && data.role in ['student', 'admin']
+        && data.status in ['pending', 'approved', 'rejected']
+        && data.onboardingDone is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidRankingEntry(data) {
+      return data.keys().hasAll([
+          'uid',
+          'displayName',
+          'questionsAnswered',
+          'questionsCorrect',
+          'streakDays',
+          'studyDaysCount',
+          'tacticalLevel',
+          'tacticalClass',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'displayName',
+          'avatarUrl',
+          'bio',
+          'cargoAlvo',
+          'questionsAnswered',
+          'questionsCorrect',
+          'streakDays',
+          'studyDaysCount',
+          'totalStudySeconds',
+          'tacticalLevel',
+          'tacticalClass',
+          'weeklyBadgeTitle',
+          'flagranteConfirmado',
+          'updatedAt'
+        ])
+        && data.uid is string && data.uid.size() >= 1 && data.uid.size() <= 128
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80
+        && (!('avatarUrl' in data) || (data.avatarUrl is string && data.avatarUrl.size() <= 250000))
+        && (!('bio' in data) || (data.bio is string && data.bio.size() <= 280))
+        && (!('cargoAlvo' in data) || (data.cargoAlvo is string && data.cargoAlvo.size() <= 80))
+        && data.questionsAnswered is number && data.questionsAnswered >= 0
+        && data.questionsCorrect is number && data.questionsCorrect >= 0
+        && data.streakDays is number && data.streakDays >= 0
+        && data.studyDaysCount is number && data.studyDaysCount >= 0
+        && (!('totalStudySeconds' in data) || (data.totalStudySeconds is number && data.totalStudySeconds >= 0))
+        && data.tacticalLevel is number && data.tacticalLevel >= 1 && data.tacticalLevel <= 10
+        && data.tacticalClass is string && data.tacticalClass.size() >= 1 && data.tacticalClass.size() <= 80
+        && (!('weeklyBadgeTitle' in data) || (data.weeklyBadgeTitle is string && data.weeklyBadgeTitle.size() <= 80))
+        && (!('flagranteConfirmado' in data) || data.flagranteConfirmado is bool)
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidWorkspaceProgress(data) {
+      return data.keys().hasAll([
+          'uid',
+          'docType',
+          'stats',
+          'weeklySkillProgress',
+          'operacaoState',
+          'weeklyCronograma',
+          'timerState',
+          'activeStage',
+          'soundEnabled',
+          'theme',
+          'updatedByDeviceId',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'docType',
+          'stats',
+          'weeklySkillProgress',
+          'operacaoState',
+          'weeklyCronograma',
+          'timerState',
+          'activeStage',
+          'soundEnabled',
+          'theme',
+          'updatedByDeviceId',
+          'updatedAt'
+        ])
+        && data.docType == 'progress'
+        && data.stats is map
+        && data.stats.totalAnswered is number && data.stats.totalAnswered >= 0
+        && data.stats.totalCorrect is number && data.stats.totalCorrect >= 0
+        && data.stats.streakDays is number && data.stats.streakDays >= 0
+        && data.stats.totalStudySeconds is number && data.stats.totalStudySeconds >= 0
+        && data.stats.studyDaysHistory is list && data.stats.studyDaysHistory.size() <= 1095
+        && (data.stats.studyDaysHistory.size() == 0 || data.stats.studyDaysHistory[0] is string)
+        && data.stats.byDiscipline is map
+        && data.weeklySkillProgress is map
+        && data.weeklySkillProgress.weekKey is string && data.weeklySkillProgress.weekKey.size() <= 24
+        && data.weeklySkillProgress.correctByDiscipline is map
+        && data.operacaoState is map
+        && data.operacaoState.openedClueIds is list && data.operacaoState.openedClueIds.size() <= 10
+        && data.operacaoState.caseSolved is bool
+        && data.operacaoState.flagranteConfirmed is bool
+        && data.weeklyCronograma is map
+        && data.weeklyCronograma.weekKey is string && data.weeklyCronograma.weekKey.size() <= 24
+        && data.weeklyCronograma.rows is list && data.weeklyCronograma.rows.size() <= 14
+        && (data.weeklyCronograma.rows.size() == 0 || data.weeklyCronograma.rows[0] is map)
+        && data.weeklyCronograma.executionRules is list && data.weeklyCronograma.executionRules.size() <= 14
+        && (data.weeklyCronograma.executionRules.size() == 0 || data.weeklyCronograma.executionRules[0] is map)
+        && data.timerState is map
+        && data.timerState.pomodoroRunning is bool
+        && data.timerState.studySessionActive is bool
+        && data.activeStage is number && data.activeStage >= 1 && data.activeStage <= 5
+        && data.soundEnabled is bool
+        && data.theme in ['light', 'dark'];
+    }
+
+    function isValidWorkspaceStudyRecords(data) {
+      return data.keys().hasAll([
+          'uid',
+          'docType',
+          'errorNotebook',
+          'reviews',
+          'editalTopics',
+          'updatedByDeviceId',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'docType',
+          'errorNotebook',
+          'reviews',
+          'editalTopics',
+          'updatedByDeviceId',
+          'updatedAt'
+        ])
+        && data.docType == 'study_records'
+        && data.errorNotebook is list && data.errorNotebook.size() <= 250
+        && (data.errorNotebook.size() == 0 || data.errorNotebook[0] is map)
+        && data.reviews is list && data.reviews.size() <= 300
+        && (data.reviews.size() == 0 || data.reviews[0] is map)
+        && data.editalTopics is list && data.editalTopics.size() <= 200
+        && (data.editalTopics.size() == 0 || data.editalTopics[0] is map);
+    }
+
+    function isValidWorkspaceSimuladosBank(data) {
+      return data.keys().hasAll([
+          'uid',
+          'docType',
+          'simuladoHistory',
+          'customQuestions',
+          'updatedByDeviceId',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'docType',
+          'simuladoHistory',
+          'customQuestions',
+          'updatedByDeviceId',
+          'updatedAt'
+        ])
+        && data.docType == 'simulados_bank'
+        && data.simuladoHistory is list && data.simuladoHistory.size() <= 20
+        && (data.simuladoHistory.size() == 0 || data.simuladoHistory[0] is map)
+        && data.customQuestions is list && data.customQuestions.size() <= 200
+        && (data.customQuestions.size() == 0 || data.customQuestions[0] is map);
+    }
+
+    function isValidWorkspaceFoxChat(data) {
+      return data.keys().hasAll([
+          'uid',
+          'docType',
+          'chatHistory',
+          'updatedByDeviceId',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'docType',
+          'chatHistory',
+          'updatedByDeviceId',
+          'updatedAt'
+        ])
+        && data.docType == 'fox_chat'
+        && data.chatHistory is list && data.chatHistory.size() <= 40
+        && (data.chatHistory.size() == 0 || data.chatHistory[0] is map);
+    }
+
+    function isValidWorkspaceLearningResources(data) {
+      return data.keys().hasAll([
+          'uid',
+          'docType',
+          'activeCareerId',
+          'referenceSources',
+          'didacticGuides',
+          'updatedByDeviceId',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'docType',
+          'activeCareerId',
+          'referenceSources',
+          'didacticGuides',
+          'updatedByDeviceId',
+          'updatedAt'
+        ])
+        && data.docType == 'learning_resources'
+        && data.activeCareerId in ['pcmg_investigador', 'pmmg_soldado', 'pmmg_oficial', 'cbmmg_soldado', 'cbmmg_oficial', 'trt4_tecnico', 'trt4_analista']
+        && data.referenceSources is list && data.referenceSources.size() <= 30
+        && (data.referenceSources.size() == 0 || data.referenceSources[0] is map)
+        && data.didacticGuides is list && data.didacticGuides.size() <= 50
+        && (data.didacticGuides.size() == 0 || data.didacticGuides[0] is map);
+    }
+
+    function isValidWorkspaceDoc(data, docId) {
+      return data.uid is string && data.uid == request.auth.uid
+        && data.updatedByDeviceId is string && data.updatedByDeviceId.size() >= 1 && data.updatedByDeviceId.size() <= 64
+        && data.updatedAt is timestamp
+        && (
+          (docId == 'progress' && isValidWorkspaceProgress(data)) ||
+          (docId == 'study_records' && isValidWorkspaceStudyRecords(data)) ||
+          (docId == 'simulados_bank' && isValidWorkspaceSimuladosBank(data)) ||
+          (docId == 'fox_chat' && isValidWorkspaceFoxChat(data)) ||
+          (docId == 'learning_resources' && isValidWorkspaceLearningResources(data))
+        );
+    }
+
+    function isValidMateriaDoc(data, subjectId) {
+      return data.keys().hasAll([
+          'uid',
+          'id',
+          'name',
+          'questoesProva',
+          'categoria',
+          'orderIndex',
+          'items',
+          'updatedByDeviceId',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'id',
+          'name',
+          'questoesProva',
+          'categoria',
+          'resumo',
+          'orderIndex',
+          'isCustom',
+          'items',
+          'updatedByDeviceId',
+          'updatedAt'
+        ])
+        && data.uid is string && data.uid == request.auth.uid
+        && data.id is string && data.id == subjectId && data.id.size() >= 1 && data.id.size() <= 128
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 140
+        && data.questoesProva is number && data.questoesProva >= 0 && data.questoesProva <= 200
+        && data.categoria in ['Conhecimentos Básicos', 'Conhecimentos Específicos', 'Personalizada']
+        && (!('resumo' in data) || (data.resumo is string && data.resumo.size() <= 500))
+        && data.orderIndex is number && data.orderIndex >= 0 && data.orderIndex <= 500
+        && (!('isCustom' in data) || data.isCustom is bool)
+        && data.items is list && data.items.size() <= 250
+        && (
+          data.items.size() == 0 ||
+          (
+            data.items[0] is map &&
+            data.items[0].id is string &&
+            data.items[0].title is string &&
+            data.items[0].visto is bool &&
+            data.items[0].revisionado is bool
+          )
+        )
+        && data.updatedByDeviceId is string && data.updatedByDeviceId.size() >= 1 && data.updatedByDeviceId.size() <= 64
+        && data.updatedAt is timestamp;
+    }
+
+    match /test/connection {
+      allow get: if true;
+    }
+
+    match /admins/{adminId} {
+      allow get: if isAdmin() && isValidId(adminId);
+      allow list: if isAdmin();
+      allow create, update, delete: if isBootstrappedAdmin() && isValidId(adminId);
+    }
+
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin() || (isSignedIn() && existing().uid == request.auth.uid);
+
+      allow create: if isVerifiedUser()
+        && isValidId(userId)
+        && isValidUserAccount(incoming())
+        && incoming().uid == request.auth.uid
+        && userId == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && (
+          isBootstrappedAdmin() ||
+          (incoming().role == 'student' && incoming().status == 'pending')
+        );
+
+      allow update: if isVerifiedUser()
+        && isValidId(userId)
+        && isValidUserAccount(incoming())
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          isAdmin() ||
+          (
+            isOwner(userId)
+            && incoming().role == existing().role
+            && incoming().status == existing().status
+            && existing().status != 'rejected'
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'displayName',
+              'fullName',
+              'bio',
+              'avatarUrl',
+              'cargoAlvo',
+              'horasPorDia',
+              'turnoHorario',
+              'onboardingDone',
+              'updatedAt'
+            ])
+          )
+        );
+
+      allow delete: if isAdmin() && isValidId(userId);
+
+      match /workspace/{docId} {
+        allow get: if isVerifiedUser() && isValidId(userId) && isValidId(docId) && isOwner(userId) && isApprovedUserDoc(userId);
+        allow list: if isVerifiedUser() && isValidId(userId) && isOwner(userId) && existing().uid == request.auth.uid && isApprovedUserDoc(userId);
+
+        allow create: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidId(docId)
+          && isOwner(userId)
+          && isValidWorkspaceDoc(incoming(), docId)
+          && incoming().updatedAt == request.time
+          && isApprovedUserDoc(userId);
+
+        allow update: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidId(docId)
+          && isOwner(userId)
+          && isValidWorkspaceDoc(incoming(), docId)
+          && incoming().uid == existing().uid
+          && incoming().docType == existing().docType
+          && incoming().updatedAt == request.time
+          && isApprovedUserDoc(userId);
+
+        allow delete: if isVerifiedUser() && isValidId(userId) && isValidId(docId) && isOwner(userId) && isApprovedUserDoc(userId);
+      }
+
+      match /materias/{subjectId} {
+        allow get: if isVerifiedUser() && isValidId(userId) && isValidId(subjectId) && isOwner(userId) && isApprovedUserDoc(userId);
+        allow list: if isVerifiedUser() && isValidId(userId) && isOwner(userId) && existing().uid == request.auth.uid && isApprovedUserDoc(userId);
+
+        allow create: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidId(subjectId)
+          && isOwner(userId)
+          && isValidMateriaDoc(incoming(), subjectId)
+          && incoming().updatedAt == request.time
+          && isApprovedUserDoc(userId);
+
+        allow update: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidId(subjectId)
+          && isOwner(userId)
+          && isValidMateriaDoc(incoming(), subjectId)
+          && incoming().uid == existing().uid
+          && incoming().id == existing().id
+          && incoming().updatedAt == request.time
+          && isApprovedUserDoc(userId);
+
+        allow delete: if isVerifiedUser() && isValidId(userId) && isValidId(subjectId) && isOwner(userId) && isApprovedUserDoc(userId);
+      }
+    }
+
+    match /ranking/{entryId} {
+      allow get: if isVerifiedUser() && isValidId(entryId);
+      allow list: if isVerifiedUser() && existing().tacticalLevel >= 1;
+
+      allow create: if isVerifiedUser()
+        && isValidId(entryId)
+        && isValidRankingEntry(incoming())
+        && incoming().updatedAt == request.time
+        && (
+          isAdmin() ||
+          (
+            entryId == request.auth.uid
+            && incoming().uid == request.auth.uid
+            && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.status == 'approved'
+          )
+        );
+
+      allow update: if isVerifiedUser()
+        && isValidId(entryId)
+        && isValidRankingEntry(incoming())
+        && incoming().uid == existing().uid
+        && incoming().updatedAt == request.time
+        && (
+          isAdmin() ||
+          (
+            isOwner(entryId)
+            && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.status == 'approved'
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'displayName',
+              'avatarUrl',
+              'bio',
+              'cargoAlvo',
+              'questionsAnswered',
+              'questionsCorrect',
+              'streakDays',
+              'studyDaysCount',
+              'totalStudySeconds',
+              'tacticalLevel',
+              'tacticalClass',
+              'weeklyBadgeTitle',
+              'flagranteConfirmado',
+              'updatedAt'
+            ])
+          )
+        );
+
+      allow delete: if isAdmin() && isValidId(entryId);
+    }
+  }
+}

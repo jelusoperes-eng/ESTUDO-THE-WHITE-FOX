@@ -1,0 +1,628 @@
+[
+  {
+    "id": "mini-ing-q1",
+    "discipline": "Inglês",
+    "topic": "Interpretação de Texto em Inglês",
+    "banca": "CRS / FUNDEP (PMMG)",
+    "year": "2024",
+    "isTrapFocus": false,
+    "enunciado": "De acordo com o texto, o acidente foi:",
+    "highlights": [],
+    "alternatives": [
+      {
+        "letter": "A",
+        "text": "Um ato de negligência por parte do motorista."
+      },
+      {
+        "letter": "B",
+        "text": "Um ato intencional, conforme as investigações."
+      },
+      {
+        "letter": "C",
+        "text": "Causado por uma falha mecânica no veículo."
+      },
+      {
+        "letter": "D",
+        "text": "Devido à alta velocidade em uma curva."
+      }
+    ],
+    "correctLetter": "B",
+    "dissection": {
+      "A": "Incorreta segundo o gabarito oficial (correta: B).",
+      "B": "Alternativa correta. A alternativa está correta porque o texto afirma que a polícia determinou que o acidente foi intencional: \"Lewistown police confirmed in a report that the crash was determined to be an intentional act, and the driver will face charges.\"",
+      "C": "Incorreta segundo o gabarito oficial (correta: B).",
+      "D": "Incorreta segundo o gabarito oficial (correta: B).",
+      "E": ""
+    },
+    "bizu": "A alternativa está correta porque o texto afirma que a polícia determinou que o acidente foi\nintencional: \"Lewistown police confirmed in a report that the crash was determined to be an\nintentional act, and the driver will face charges.\"",
+    "source": "Mini Simulado — Inglês (Q1)",
+    "sourceId": "src-mini-ing",
+    "sourceTitle": "Mini Simulado — Inglês",
+    "careerIds": [
+      "pmmg_soldado",
+      "pmmg_oficial"
+    ],
+    "baseTextTitle": "Text I",
+    "baseText": "Text I\n\nCar Crashes into Second Floor of Pennsylvania Home\n\nA man intentionally drove his car into the second floor of a house in Pennsylvania on Sunday, according to officials. The driver faces pending charges after police found a grey vehicle lodged in the side of the house in Lewistown. Authorities have not yet explained how the car reached the second floor. \"The pictures speak for themselves,\" a fire official told the BBC. Sam Baumgardner, an administrator with the Junction Fire Company, said that one to three people were inside the home at the time of the crash, but none were injured. Baumgardner added that the driver, who sustained injuries, managed to climb onto the roof and was taken to the hospital. He explained that the car likely hit the second floor because of a culvert—a tunnel for a stream under a road or railway—next to the house. The driver reportedly \"went into the culvert, launched into the air, and landed on the second floor.\" Lewistown police confirmed in a report that the crash was determined to be an intentional act, and the driver will face charges. The fire department reported it took around three hours to remove the car from the second floor. \"The rescue team had to think creatively,\" Baumgardner said. Rescue crews stabilized the house and covered the crash hole with a tarp in preparation for an incoming storm, according to a Facebook post by the Junction Fire Company.\n\n(Source: BBC News)"
+  },
+  {
+    "id": "mini-ing-q2",
+    "discipline": "Inglês",
+    "topic": "Interpretação de Texto em Inglês",
+    "banca": "CRS / FUNDEP (PMMG)",
+    "year": "2024",
+    "isTrapFocus": false,
+    "enunciado": "Qual fator contribuiu para que o carro atingisse o segundo andar da casa?",
+    "highlights": [],
+    "alternatives": [
+      {
+        "letter": "A",
+        "text": "A inclinação da rua em frente à casa."
+      },
+      {
+        "letter": "B",
+        "text": "A presença de um obstáculo na estrada."
+      },
+      {
+        "letter": "C",
+        "text": "Um túnel que passa sob a estrada, ao lado da casa."
+      },
+      {
+        "letter": "D",
+        "text": "A velocidade excessiva do motorista."
+      }
+    ],
+    "correctLetter": "C",
+    "dissection": {
+      "A": "Incorreta segundo o gabarito oficial (correta: C).",
+      "B": "Incorreta segundo o gabarito oficial (correta: C).",
+      "C": "Alternativa correta. A alternativa está correta, pois o texto explica que o carro atingiu o segundo andar devido à presença de um \"culvert\", que é um túnel: \"He explained that the car likely hit the second floor because of a culvert—a tunnel for a stream under a road or railway—next to the house.\"",
+      "D": "Incorreta segundo o gabarito oficial (correta: C).",
+      "E": ""
+    },
+    "bizu": "A alternativa está correta, pois o texto explica que o carro atingiu o segundo andar devido à\npresença de um \"culvert\", que é um túnel: \"He explained that the car likely hit the second floor\nbecause of a culvert—a tunnel for a stream under a road or railway—next to the house.\"",
+    "source": "Mini Simulado — Inglês (Q2)",
+    "sourceId": "src-mini-ing",
+    "sourceTitle": "Mini Simulado — Inglês",
+    "careerIds": [
+      "pmmg_soldado",
+      "pmmg_oficial"
+    ],
+    "baseTextTitle": "Text I",
+    "baseText": "Text I\n\nCar Crashes into Second Floor of Pennsylvania Home\n\nA man intentionally drove his car into the second floor of a house in Pennsylvania on Sunday, according to officials. The driver faces pending charges after police found a grey vehicle lodged in the side of the house in Lewistown. Authorities have not yet explained how the car reached the second floor. \"The pictures speak for themselves,\" a fire official told the BBC. Sam Baumgardner, an administrator with the Junction Fire Company, said that one to three people were inside the home at the time of the crash, but none were injured. Baumgardner added that the driver, who sustained injuries, managed to climb onto the roof and was taken to the hospital. He explained that the car likely hit the second floor because of a culvert—a tunnel for a stream under a road or railway—next to the house. The driver reportedly \"went into the culvert, launched into the air, and landed on the second floor.\" Lewistown police confirmed in a report that the crash was determined to be an intentional act, and the driver will face charges. The fire department reported it took around three hours to remove the car from the second floor. \"The rescue team had to think creatively,\" Baumgardner said. Rescue crews stabilized the house and covered the crash hole with a tarp in preparation for an incoming storm, according to a Facebook post by the Junction Fire Company.\n\n(Source: BBC News)"
+  },
+  {
+    "id": "mini-ing-q3",
+    "discipline": "Inglês",
+    "topic": "Interpretação de Texto em Inglês",
+    "banca": "CRS / FUNDEP (PMMG)",
+    "year": "2024",
+    "isTrapFocus": false,
+    "enunciado": "Em relação aos moradores da casa, o texto informa que:",
+    "highlights": [],
+    "alternatives": [
+      {
+        "letter": "A",
+        "text": "Todos os ocupantes da casa ficaram feridos."
+      },
+      {
+        "letter": "B",
+        "text": "Não havia ninguém em casa no momento do acidente."
+      },
+      {
+        "letter": "C",
+        "text": "Havia entre uma e três pessoas, mas nenhuma delas se feriu."
+      },
+      {
+        "letter": "D",
+        "text": "Uma pessoa ficou gravemente ferida no acidente."
+      }
+    ],
+    "correctLetter": "C",
+    "dissection": {
+      "A": "Incorreta segundo o gabarito oficial (correta: C).",
+      "B": "Incorreta segundo o gabarito oficial (correta: C).",
+      "C": "Alternativa correta. A alternativa está correta porque o texto menciona que havia entre uma e três pessoas na casa e que ninguém se feriu:\"Sam Baumgardner, an administrator with the Junction Fire Company, said that one to three people were inside the home at the time of the crash, but none were injured.\"",
+      "D": "Incorreta segundo o gabarito oficial (correta: C).",
+      "E": ""
+    },
+    "bizu": "A alternativa está correta porque o texto menciona que havia entre uma e três pessoas na casa e\nque ninguém se feriu:\"Sam Baumgardner, an administrator with the Junction Fire Company, said\nthat one to three people were inside the home at the time of the crash, but none were injured.\"",
+    "source": "Mini Simulado — Inglês (Q3)",
+    "sourceId": "src-mini-ing",
+    "sourceTitle": "Mini Simulado — Inglês",
+    "careerIds": [
+      "pmmg_soldado",
+      "pmmg_oficial"
+    ],
+    "baseTextTitle": "Text I",
+    "baseText": "Text I\n\nCar Crashes into Second Floor of Pennsylvania Home\n\nA man intentionally drove his car into the second floor of a house in Pennsylvania on Sunday, according to officials. The driver faces pending charges after police found a grey vehicle lodged in the side of the house in Lewistown. Authorities have not yet explained how the car reached the second floor. \"The pictures speak for themselves,\" a fire official told the BBC. Sam Baumgardner, an administrator with the Junction Fire Company, said that one to three people were inside the home at the time of the crash, but none were injured. Baumgardner added that the driver, who sustained injuries, managed to climb onto the roof and was taken to the hospital. He explained that the car likely hit the second floor because of a culvert—a tunnel for a stream under a road or railway—next to the house. The driver reportedly \"went into the culvert, launched into the air, and landed on the second floor.\" Lewistown police confirmed in a report that the crash was determined to be an intentional act, and the driver will face charges. The fire department reported it took around three hours to remove the car from the second floor. \"The rescue team had to think creatively,\" Baumgardner said. Rescue crews stabilized the house and covered the crash hole with a tarp in preparation for an incoming storm, according to a Facebook post by the Junction Fire Company.\n\n(Source: BBC News)"
+  },
+  {
+    "id": "mini-ing-q4",
+    "discipline": "Inglês",
+    "topic": "Interpretação de Texto em Inglês",
+    "banca": "CRS / FUNDEP (PMMG)",
+    "year": "2024",
+    "isTrapFocus": false,
+    "enunciado": "Quanto tempo os bombeiros levaram para remover o carro do segundo andar?",
+    "highlights": [],
+    "alternatives": [
+      {
+        "letter": "A",
+        "text": "Aproximadamente uma hora."
+      },
+      {
+        "letter": "B",
+        "text": "Cerca de duas horas e meia."
+      },
+      {
+        "letter": "C",
+        "text": "Cerca de três horas."
+      },
+      {
+        "letter": "D",
+        "text": "Aproximadamente quatro horas."
+      }
+    ],
+    "correctLetter": "C",
+    "dissection": {
+      "A": "Incorreta segundo o gabarito oficial (correta: C).",
+      "B": "Incorreta segundo o gabarito oficial (correta: C).",
+      "C": "Alternativa correta. A alternativa está correta, já que o texto informa que os bombeiros levaram aproximadamente três horas para remover o carro: \"The fire department reported it took around three hours to remove the car from the second floor.\"",
+      "D": "Incorreta segundo o gabarito oficial (correta: C).",
+      "E": ""
+    },
+    "bizu": "A alternativa está correta, já que o texto informa que os bombeiros levaram aproximadamente três\nhoras para remover o carro: \"The fire department reported it took around three hours to remove the\ncar from the second floor.\"",
+    "source": "Mini Simulado — Inglês (Q4)",
+    "sourceId": "src-mini-ing",
+    "sourceTitle": "Mini Simulado — Inglês",
+    "careerIds": [
+      "pmmg_soldado",
+      "pmmg_oficial"
+    ],
+    "baseTextTitle": "Text I",
+    "baseText": "Text I\n\nCar Crashes into Second Floor of Pennsylvania Home\n\nA man intentionally drove his car into the second floor of a house in Pennsylvania on Sunday, according to officials. The driver faces pending charges after police found a grey vehicle lodged in the side of the house in Lewistown. Authorities have not yet explained how the car reached the second floor. \"The pictures speak for themselves,\" a fire official told the BBC. Sam Baumgardner, an administrator with the Junction Fire Company, said that one to three people were inside the home at the time of the crash, but none were injured. Baumgardner added that the driver, who sustained injuries, managed to climb onto the roof and was taken to the hospital. He explained that the car likely hit the second floor because of a culvert—a tunnel for a stream under a road or railway—next to the house. The driver reportedly \"went into the culvert, launched into the air, and landed on the second floor.\" Lewistown police confirmed in a report that the crash was determined to be an intentional act, and the driver will face charges. The fire department reported it took around three hours to remove the car from the second floor. \"The rescue team had to think creatively,\" Baumgardner said. Rescue crews stabilized the house and covered the crash hole with a tarp in preparation for an incoming storm, according to a Facebook post by the Junction Fire Company.\n\n(Source: BBC News)"
+  },
+  {
+    "id": "mini-ing-q5",
+    "discipline": "Inglês",
+    "topic": "Interpretação de Texto em Inglês",
+    "banca": "CRS / FUNDEP (PMMG)",
+    "year": "2024",
+    "isTrapFocus": false,
+    "enunciado": "Qual foi a providência tomada pelas equipes de resgate após a remoção do\ncarro?",
+    "highlights": [],
+    "alternatives": [
+      {
+        "letter": "A",
+        "text": "Reconstruíram a parte da casa danificada pelo impacto."
+      },
+      {
+        "letter": "B",
+        "text": "Colocaram uma lona sobre o buraco deixado pelo carro."
+      },
+      {
+        "letter": "C",
+        "text": "Isolaram a área sem tomar outras providências."
+      },
+      {
+        "letter": "D",
+        "text": "Demoliram a parte do segundo andar para evitar riscos."
+      }
+    ],
+    "correctLetter": "B",
+    "dissection": {
+      "A": "Incorreta segundo o gabarito oficial (correta: B).",
+      "B": "Alternativa correta. A alternativa está correta, já que o texto informa que os bombeiros levaram aproximadamente três horas para remover o carro: \"The fire department reported it took around three hours to remove the car from the second floor.\"",
+      "C": "Incorreta segundo o gabarito oficial (correta: B).",
+      "D": "Incorreta segundo o gabarito oficial (correta: B).",
+      "E": ""
+    },
+    "bizu": "A alternativa está correta, já que o texto informa que os bombeiros levaram aproximadamente três\nhoras para remover o carro: \"The fire department reported it took around three hours to remove the\ncar from the second floor.\"",
+    "source": "Mini Simulado — Inglês (Q5)",
+    "sourceId": "src-mini-ing",
+    "sourceTitle": "Mini Simulado — Inglês",
+    "careerIds": [
+      "pmmg_soldado",
+      "pmmg_oficial"
+    ],
+    "baseTextTitle": "Text I",
+    "baseText": "Text I\n\nCar Crashes into Second Floor of Pennsylvania Home\n\nA man intentionally drove his car into the second floor of a house in Pennsylvania on Sunday, according to officials. The driver faces pending charges after police found a grey vehicle lodged in the side of the house in Lewistown. Authorities have not yet explained how the car reached the second floor. \"The pictures speak for themselves,\" a fire official told the BBC. Sam Baumgardner, an administrator with the Junction Fire Company, said that one to three people were inside the home at the time of the crash, but none were injured. Baumgardner added that the driver, who sustained injuries, managed to climb onto the roof and was taken to the hospital. He explained that the car likely hit the second floor because of a culvert—a tunnel for a stream under a road or railway—next to the house. The driver reportedly \"went into the culvert, launched into the air, and landed on the second floor.\" Lewistown police confirmed in a report that the crash was determined to be an intentional act, and the driver will face charges. The fire department reported it took around three hours to remove the car from the second floor. \"The rescue team had to think creatively,\" Baumgardner said. Rescue crews stabilized the house and covered the crash hole with a tarp in preparation for an incoming storm, according to a Facebook post by the Junction Fire Company.\n\n(Source: BBC News)"
+  },
+  {
+    "id": "mini-dudh-q1",
+    "discipline": "DUDH",
+    "topic": "Declaração Universal dos Direitos Humanos",
+    "banca": "CRS / FUNDEP (PMMG)",
+    "year": "2024",
+    "isTrapFocus": false,
+    "enunciado": "De acordo com a Declaração Universal dos Direitos Humanos, o objetivo primordial\ndos direitos e liberdades nela proclamados é",
+    "highlights": [],
+    "alternatives": [
+      {
+        "letter": "A",
+        "text": "impor restrições aos direitos individuais em prol do bem-estar coletivo."
+      },
+      {
+        "letter": "B",
+        "text": "estabelecer direitos exclusivamente para grupos minoritários."
+      },
+      {
+        "letter": "C",
+        "text": "garantir o bem-estar social de todos os indivíduos, a qualquer preço."
+      },
+      {
+        "letter": "D",
+        "text": "proteger a dignidade humana e promover o desenvolvimento da personalidade de\ncada indivíduo."
+      }
+    ],
+    "correctLetter": "D",
+    "dissection": {
+      "A": "Incorreta segundo o gabarito oficial (correta: D).",
+      "B": "Incorreta segundo o gabarito oficial (correta: D).",
+      "C": "Incorreta segundo o gabarito oficial (correta: D).",
+      "D": "Alternativa correta. D.U.D.H é a base da luta universal contra a opressão e a discriminação. Defende a igualdade e a dignidade das pessoas e reconhece que os direitos humanos e as liberdades fundamentais devem ser aplicados a cada cidadão do planeta.",
+      "E": ""
+    },
+    "bizu": "D.U.D.H é a base da luta universal contra a opressão e a discriminação. Defende a igualdade e\na dignidade das pessoas e reconhece que os direitos humanos e as liberdades\nfundamentais devem ser aplicados a cada cidadão do planeta.",
+    "source": "Mini Simulado — DUDH (Q1)",
+    "sourceId": "src-mini-dudh",
+    "sourceTitle": "Mini Simulado — DUDH",
+    "careerIds": [
+      "pmmg_soldado",
+      "pmmg_oficial"
+    ]
+  },
+  {
+    "id": "mini-dudh-q2",
+    "discipline": "DUDH",
+    "topic": "Declaração Universal dos Direitos Humanos",
+    "banca": "CRS / FUNDEP (PMMG)",
+    "year": "2024",
+    "isTrapFocus": false,
+    "enunciado": "A Declaração Universal dos Direitos Humanos também aborda a educação como\num direito fundamental. Conforme este documento, como deve ser acessada a educação primária?",
+    "highlights": [],
+    "alternatives": [
+      {
+        "letter": "A",
+        "text": "A educação deve ser exclusiva e priorizar apenas os cidadãos de alta renda."
+      },
+      {
+        "letter": "B",
+        "text": "A educação é um privilégio e não um direito básico."
+      },
+      {
+        "letter": "C",
+        "text": "A educação deve ser gratuita, pelo menos nos níveis elementares e fundamentais."
+      },
+      {
+        "letter": "D",
+        "text": "A educação deve ser fornecida com base na capacidade de pagamento do indivíduo."
+      }
+    ],
+    "correctLetter": "C",
+    "dissection": {
+      "A": "Incorreta segundo o gabarito oficial (correta: C).",
+      "B": "Incorreta segundo o gabarito oficial (correta: C).",
+      "C": "Alternativa correta. Artigo 26 1. Todo ser humano tem direito à instrução. A instrução será gratuita, pelo menos nos graus elementares e fundamentais. A instrução elementar será obrigatória. A instrução técnico- profissional será acessível a todos, bem como a instrução superior, esta baseada no mérito.",
+      "D": "Incorreta segundo o gabarito oficial (correta: C).",
+      "E": ""
+    },
+    "bizu": "Artigo 26\n1. Todo ser humano tem direito à instrução. A instrução será gratuita, pelo menos nos graus\nelementares e fundamentais. A instrução elementar será obrigatória. A instrução técnico-\nprofissional será acessível a todos, bem como a instrução superior, esta baseada no mérito.",
+    "source": "Mini Simulado — DUDH (Q2)",
+    "sourceId": "src-mini-dudh",
+    "sourceTitle": "Mini Simulado — DUDH",
+    "careerIds": [
+      "pmmg_soldado",
+      "pmmg_oficial"
+    ]
+  },
+  {
+    "id": "mini-dudh-q3",
+    "discipline": "DUDH",
+    "topic": "Declaração Universal dos Direitos Humanos",
+    "banca": "CRS / FUNDEP (PMMG)",
+    "year": "2024",
+    "isTrapFocus": false,
+    "enunciado": "Declaração Universal dos Direitos Humanos estabelece princípios fundamentais\npara a proteção universal dos direitos humanos. Entre suas várias diretrizes, qual, das seguintes,\né afirmada como um direito básico de todo ser humano.",
+    "highlights": [],
+    "alternatives": [
+      {
+        "letter": "A",
+        "text": "O direito à liberdade de expressão e à privacidade deve ser restrito em tempos de crise."
+      },
+      {
+        "letter": "B",
+        "text": "Todo ser humano tem o direito à vida, à liberdade e à segurança pessoal."
+      },
+      {
+        "letter": "C",
+        "text": "As nações têm o direito de suspender os direitos humanos em situações de guerra\ndeclarada."
+      },
+      {
+        "letter": "D",
+        "text": "A discriminação é permitida em circunstâncias especiais definidas por lei."
+      }
+    ],
+    "correctLetter": "B",
+    "dissection": {
+      "A": "Incorreta segundo o gabarito oficial (correta: B).",
+      "B": "Alternativa correta. Artigo 3 Todo ser humano tem direito à vida, à liberdade e à segurança pessoal.",
+      "C": "Incorreta segundo o gabarito oficial (correta: B).",
+      "D": "Incorreta segundo o gabarito oficial (correta: B).",
+      "E": ""
+    },
+    "bizu": "Artigo 3\nTodo ser humano tem direito à vida, à liberdade e à segurança pessoal.",
+    "source": "Mini Simulado — DUDH (Q3)",
+    "sourceId": "src-mini-dudh",
+    "sourceTitle": "Mini Simulado — DUDH",
+    "careerIds": [
+      "pmmg_soldado",
+      "pmmg_oficial"
+    ]
+  },
+  {
+    "id": "mini-dudh-q4",
+    "discipline": "DUDH",
+    "topic": "Declaração Universal dos Direitos Humanos",
+    "banca": "CRS / FUNDEP (PMMG)",
+    "year": "2024",
+    "isTrapFocus": false,
+    "enunciado": "Declaração Universal dos Direitos Humanos foi aprovada pela Assembleia Geral\nda Organização das Nações Unidas (ONU), em 10 de dezembro de 1948, sob a forma de",
+    "highlights": [],
+    "alternatives": [
+      {
+        "letter": "A",
+        "text": "Resolução."
+      },
+      {
+        "letter": "B",
+        "text": "Decreto."
+      },
+      {
+        "letter": "C",
+        "text": "Emenda à Constituição."
+      },
+      {
+        "letter": "D",
+        "text": "Protocolo."
+      }
+    ],
+    "correctLetter": "A",
+    "dissection": {
+      "A": "Alternativa correta. A Declaração foi proclamada pela Assembleia Geral das Nações Unidas em Paris, em 10 de dezembro de 1948, por meio da Resolução 217-A (III)",
+      "B": "Incorreta segundo o gabarito oficial (correta: A).",
+      "C": "Incorreta segundo o gabarito oficial (correta: A).",
+      "D": "Incorreta segundo o gabarito oficial (correta: A).",
+      "E": ""
+    },
+    "bizu": "A Declaração foi proclamada pela Assembleia Geral das Nações Unidas em Paris, em 10 de\ndezembro de 1948, por meio da Resolução 217-A (III)",
+    "source": "Mini Simulado — DUDH (Q4)",
+    "sourceId": "src-mini-dudh",
+    "sourceTitle": "Mini Simulado — DUDH",
+    "careerIds": [
+      "pmmg_soldado",
+      "pmmg_oficial"
+    ]
+  },
+  {
+    "id": "mini-dudh-q5",
+    "discipline": "DUDH",
+    "topic": "Declaração Universal dos Direitos Humanos",
+    "banca": "CRS / FUNDEP (PMMG)",
+    "year": "2024",
+    "isTrapFocus": false,
+    "enunciado": "O preâmbulo da Declaração Universal dos Direitos Humanos, assinale a afirmação\nverdadeira.",
+    "highlights": [],
+    "alternatives": [
+      {
+        "letter": "A",
+        "text": "Apresenta a essencialidade na promoção e no desenvolvimento de relações\namistosas entre as nações e assegura que os direitos humanos sejam protegidos pelo\nimpério da lei."
+      },
+      {
+        "letter": "B",
+        "text": "Entende que é legítima a rebelião contra a tirania e a opressão, desde que dentro dos limites\napontados na própria Declaração."
+      },
+      {
+        "letter": "C",
+        "text": "Apresenta o repúdio público e a sanção aos atos bárbaros que difamam a consciência da\nhumanidade."
+      },
+      {
+        "letter": "D",
+        "text": "Invoca todas as nações do mundo a pactuar, por tratados e convenções, compromissos de\nobservância da Declaração."
+      }
+    ],
+    "correctLetter": "A",
+    "dissection": {
+      "A": "Alternativa correta. Preâmbulo Considerando que o reconhecimento da dignidade inerente a todos os membros da família humana e de seus direitos iguais e inalienáveis é o fundamento da liberdade, da justiça e da paz no mundo, Considerando que o desprezo e o desrespeito pelos direitos humanos resultaram em atos bárbaros que ultrajaram a consciência da humanidade e que o advento de um mundo em que mulheres e homens gozem de liberdade de palavra, de crença e da liberdade de viverem a salvo do temor e da necessidade foi proclamado como a mais alta aspiração do ser humano comum, Considerando ser essencial que os direitos humanos sejam protegidos pelo império da lei, par",
+      "B": "Incorreta segundo o gabarito oficial (correta: A).",
+      "C": "Incorreta segundo o gabarito oficial (correta: A).",
+      "D": "Incorreta segundo o gabarito oficial (correta: A).",
+      "E": ""
+    },
+    "bizu": "Preâmbulo\nConsiderando que o reconhecimento da dignidade inerente a todos os membros da família humana\ne de seus direitos iguais e inalienáveis é o fundamento da liberdade, da justiça e da paz no mundo,\nConsiderando que o desprezo e o desrespeito pelos direitos humanos resultaram em atos bárbaros\nque ultrajaram a consc",
+    "source": "Mini Simulado — DUDH (Q5)",
+    "sourceId": "src-mini-dudh",
+    "sourceTitle": "Mini Simulado — DUDH",
+    "careerIds": [
+      "pmmg_soldado",
+      "pmmg_oficial"
+    ]
+  },
+  {
+    "id": "mini-lp-q1",
+    "discipline": "Língua Portuguesa",
+    "topic": "Morfologia — Classes de Palavras",
+    "banca": "CRS / FUNDEP (PMMG)",
+    "year": "2024",
+    "isTrapFocus": false,
+    "enunciado": "Leve em consideração a seguinte oração: “A comunicação é eficiente e permite a\ntroca de informações levando em consideração o estado emocional do paciente e da família” (linhas\n31-32). Segundo a análise morfológica, a classificação dos itens grifados é, respectivamente:",
+    "highlights": [],
+    "alternatives": [
+      {
+        "letter": "A",
+        "text": "adjetivo, verbo e adjetivo."
+      },
+      {
+        "letter": "B",
+        "text": "adjetivo, adjetivo e verbo."
+      },
+      {
+        "letter": "C",
+        "text": "verbo, verbo e substantivo."
+      },
+      {
+        "letter": "D",
+        "text": "substantivo, verbo e adjetivo."
+      }
+    ],
+    "correctLetter": "D",
+    "dissection": {
+      "A": "Incorreta segundo o gabarito oficial (correta: D).",
+      "B": "Incorreta segundo o gabarito oficial (correta: D).",
+      "C": "Incorreta segundo o gabarito oficial (correta: D).",
+      "D": "Alternativa correta. “A comunicação”: substantivo, nomeia algo; \"permite\" (verbo \"permitir\" conjugado na terceira pessoa do singular do presente do indicativo); estado “emocional” (adjetivo, caracteriza o substantivo \"estado\").",
+      "E": ""
+    },
+    "bizu": "“A comunicação”: substantivo, nomeia algo; \"permite\" (verbo \"permitir\" conjugado na terceira\npessoa do singular do presente do indicativo); estado “emocional” (adjetivo, caracteriza o\nsubstantivo \"estado\").",
+    "source": "Mini Simulado — LP Morfologia (Q1)",
+    "sourceId": "src-mini-lp",
+    "sourceTitle": "Mini Simulado — LP Morfologia",
+    "careerIds": [
+      "pmmg_soldado",
+      "pmmg_oficial"
+    ]
+  },
+  {
+    "id": "mini-lp-q2",
+    "discipline": "Língua Portuguesa",
+    "topic": "Morfologia — Classes de Palavras",
+    "banca": "CRS / FUNDEP (PMMG)",
+    "year": "2024",
+    "isTrapFocus": false,
+    "enunciado": "Leia o poema para responder à questão. Soneto de Fidelidade - Vinicius de Moraes\n“De tudo ao meu amor serei atento Antes, e com tal zelo, e sempre, e tanto Que mesmo em face\ndo maior encanto Dele se encante mais meu pensamento [...]” Assinale a alternativa que apresenta\ncorreta e respectivamente a sequência de classificação morfológica dos termos destacados.",
+    "highlights": [],
+    "alternatives": [
+      {
+        "letter": "A",
+        "text": "Adjetivo, pronome, substantivo, artigo."
+      },
+      {
+        "letter": "B",
+        "text": "Verbo, conjunção, advérbio, verbo."
+      },
+      {
+        "letter": "C",
+        "text": "Adjetivo, advérbio, preposição, verbo."
+      },
+      {
+        "letter": "D",
+        "text": "Pronome, preposição, conjunção, preposição."
+      }
+    ],
+    "correctLetter": "C",
+    "dissection": {
+      "A": "Incorreta segundo o gabarito oficial (correta: C).",
+      "B": "Incorreta segundo o gabarito oficial (correta: C).",
+      "C": "Alternativa correta. \" ATENTO \" = ADJETIVO: atribui qualidade, característica, aspecto ou estado ao substantivo. \" SEMPRE \" = ADVÉRBIO DE TEMPO \" EM \" = PREPOSIÇÃO: ligar dois elementos de uma frase. \" ENCANTE \" = ENCANTAR (VERBO / AÇÃO: AO FAZER A FLEXÃO VERBAL: IRÁ TERMINAR EM: AR, ER , IR ) “",
+      "D": "Incorreta segundo o gabarito oficial (correta: C).",
+      "E": ""
+    },
+    "bizu": "\" ATENTO \" = ADJETIVO: atribui qualidade, característica, aspecto ou estado ao substantivo. \"\nSEMPRE \" = ADVÉRBIO DE TEMPO \" EM \" = PREPOSIÇÃO: ligar dois elementos de uma frase.\n\" ENCANTE \" = ENCANTAR (VERBO / AÇÃO: AO FAZER A FLEXÃO VERBAL: IRÁ TERMINAR\nEM: AR, ER , IR )\n\n“",
+    "source": "Mini Simulado — LP Morfologia (Q2)",
+    "sourceId": "src-mini-lp",
+    "sourceTitle": "Mini Simulado — LP Morfologia",
+    "careerIds": [
+      "pmmg_soldado",
+      "pmmg_oficial"
+    ]
+  },
+  {
+    "id": "mini-lp-q4",
+    "discipline": "Língua Portuguesa",
+    "topic": "Morfologia — Classes de Palavras",
+    "banca": "CRS / FUNDEP (PMMG)",
+    "year": "2024",
+    "isTrapFocus": false,
+    "enunciado": "Pensando na concordância nominal e em classe de palavras, assinale a alternativa\ncorreta quanto aos termos numerados no período a seguir:\nÂngela fez todo o trabalho do escritório só (1), e Maria só (2) arrumou os canteiros da horta. As\nduas, quando estão a sós (3), gostam de ler e cozinhar.",
+    "highlights": [],
+    "alternatives": [
+      {
+        "letter": "A",
+        "text": "(1) adjetivo, variável; (2) advérbio, invariável; (3) locução, invariável."
+      },
+      {
+        "letter": "B",
+        "text": "(1) advérbio, invariável; (2) adjetivo, variável; (3) locução, variável."
+      },
+      {
+        "letter": "C",
+        "text": "(1) advérbio, invariável; (2) advérbio, invariável; (3) locução, invariável."
+      },
+      {
+        "letter": "D",
+        "text": "(1) adjetivo variável; (2) adjetivo, variável; (3) locução, variável."
+      }
+    ],
+    "correctLetter": "C",
+    "dissection": {
+      "A": "Incorreta segundo o gabarito oficial (correta: C).",
+      "B": "Incorreta segundo o gabarito oficial (correta: C).",
+      "C": "Alternativa correta. 1 → equivale a \"sozinha\", sendo um adjetivo e sendo variável: Os homens fizeram todo o trabalho do escritório sós (sozinhos); 2 → equivale a \"somente\", aqui temos uma divergência, muitos gramáticos veem somente como uma palavra denotativa de exclusão, no caso a banca apoiou-se em um gramático que enxerga como um advérbio de exclusão, sendo uma classe de palavra invariável; 3 → equivale a uma locução adverbial formada pela preposição \"a\" e pelo adjetivo \"sós\", sendo invariável: Eu quero ficar a sós; Nós queremos ficar a sós. Leia a frase a baixo: “Homem que se cuida não perde o melhor da vida.”",
+      "D": "Incorreta segundo o gabarito oficial (correta: C).",
+      "E": ""
+    },
+    "bizu": "1 → equivale a \"sozinha\", sendo um adjetivo e sendo variável: Os homens fizeram todo o trabalho\ndo escritório sós (sozinhos);\n2 → equivale a \"somente\", aqui temos uma divergência, muitos gramáticos veem somente como\numa palavra denotativa de exclusão, no caso a banca apoiou-se em um gramático que enxerga\ncomo um advérb",
+    "source": "Mini Simulado — LP Morfologia (Q4)",
+    "sourceId": "src-mini-lp",
+    "sourceTitle": "Mini Simulado — LP Morfologia",
+    "careerIds": [
+      "pmmg_soldado",
+      "pmmg_oficial"
+    ]
+  },
+  {
+    "id": "mini-lp-q5",
+    "discipline": "Língua Portuguesa",
+    "topic": "Morfologia — Classes de Palavras",
+    "banca": "CRS / FUNDEP (PMMG)",
+    "year": "2024",
+    "isTrapFocus": false,
+    "enunciado": "O vocábulo “que” que segue a palavra “homem” cumpre papel coesivo e deve ser\nclassificado, morfologicamente como:",
+    "highlights": [],
+    "alternatives": [
+      {
+        "letter": "A",
+        "text": "pronome relativo."
+      },
+      {
+        "letter": "B",
+        "text": "conjunção integrante."
+      },
+      {
+        "letter": "C",
+        "text": "conjunção explicativa."
+      },
+      {
+        "letter": "D",
+        "text": "pronome indefinido."
+      }
+    ],
+    "correctLetter": "A",
+    "dissection": {
+      "A": "Alternativa correta. PRONOME RELATIVO - Substitui o \"que\" por \"o qual\" ou suas flexões se fizer sentido é um pronome relativo. Homem o qual se cuida não perde o melhor da vida - com sentido",
+      "B": "Incorreta segundo o gabarito oficial (correta: A).",
+      "C": "Incorreta segundo o gabarito oficial (correta: A).",
+      "D": "Incorreta segundo o gabarito oficial (correta: A).",
+      "E": ""
+    },
+    "bizu": "PRONOME RELATIVO - Substitui o \"que\" por \"o qual\" ou suas flexões se fizer sentido é um\npronome relativo. Homem o qual se cuida não perde o melhor da vida - com sentido",
+    "source": "Mini Simulado — LP Morfologia (Q5)",
+    "sourceId": "src-mini-lp",
+    "sourceTitle": "Mini Simulado — LP Morfologia",
+    "careerIds": [
+      "pmmg_soldado",
+      "pmmg_oficial"
+    ]
+  }
+]
